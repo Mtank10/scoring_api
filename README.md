@@ -65,13 +65,13 @@ npm start
 
 ### Base URL
 ```
-http://localhost:3000
+https://scoring-api-plyu.onrender.com/
 ```
 
 ### 1. Create/Update Product Offer
 
 ```bash
-curl -X POST http://localhost:3000/api/offer \
+curl -X POST https://scoring-api-plyu.onrender.com/api/offer \
   -H "Content-Type: application/json" \
   -d '{
     "name": "AI Outreach Automation",
@@ -83,7 +83,7 @@ curl -X POST http://localhost:3000/api/offer \
 ### 2. Upload Leads CSV
 
 ```bash
-curl -X POST http://localhost:3000/api/leads/upload \
+curl -X POST https://scoring-api-plyu.onrender.com/api/leads/upload \
   -F "leads=@sample_leads.csv"
 ```
 
@@ -98,7 +98,7 @@ curl -X POST http://localhost:3000/api/leads/upload \
 ### 3. Run Scoring
 
 ```bash
-curl -X POST http://localhost:3000/api/score \
+curl -X POST https://scoring-api-plyu.onrender.com/api/score \
   -H "Content-Type: application/json" \
   -d '{}'
 ```
@@ -110,13 +110,13 @@ Optional parameters:
 ### 4. Get Results (JSON)
 
 ```bash
-curl http://localhost:3000/api/results
+curl https://scoring-api-plyu.onrender.com/api/results
 ```
 
 ### 5. Export Results (CSV)
 
 ```bash
-curl http://localhost:3000/api/results/csv -o scoring_results.csv
+curl https://scoring-api-plyu.onrender.com/api/results/csv -o scoring_results.csv
 ```
 
 ## 🧮 Scoring Logic
